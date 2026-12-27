@@ -1,0 +1,8 @@
+uproot>=5.0
+awkward>=2.0
+numpy>=1.22
+matplotlib>=3.5
+ipywidgets>=8.0
+plotly>=7.2.0
+anywidget>=0.9
+nbformat>=5.7
